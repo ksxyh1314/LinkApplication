@@ -12,7 +12,11 @@ void test01() {
         cout<<l1.elem[i]<<" ";
     }
 }
+void test02() {
+
+}
 int main() {
     test01();
+    test02();
     return 0;
 }
