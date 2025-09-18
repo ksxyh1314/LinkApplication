@@ -1,6 +1,6 @@
 #include <iostream>
 #include "LinTaMerge.h"
-int main() {
+void test01() {
     Sqlist l1;
     Sqlist l2;
     initSqlist(l1);
@@ -11,5 +11,8 @@ int main() {
     for (int i=0;i<l1.length;i++) {
         cout<<l1.elem[i]<<" ";
     }
+}
+int main() {
+    test01();
     return 0;
 }
